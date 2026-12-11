@@ -1,0 +1,54 @@
+:root{color-scheme:dark;--fg:#fff;--bg:#000;--muted:#9a9a9a;--line:#262626;--accent:#fff;--ph:#161616}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+header.site{padding:28px 0 20px}
+header.site .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline;justify-content:space-between}
+.logo{font-size:20px;text-decoration:none;letter-spacing:.02em}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px}
+nav a{text-decoration:none;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding:4px 0;border-bottom:1px solid transparent}
+nav a:hover,nav a[aria-current]{color:var(--fg);border-bottom-color:var(--fg)}
+main{padding:16px 0 64px;min-height:60vh}
+h1{font-size:32px;font-weight:400;margin:8px 0 24px;letter-spacing:.01em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 20px}
+.card{text-decoration:none;display:block}
+.thumb{aspect-ratio:16/9;background:var(--ph);overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.03)}
+.thumb .ph{font-size:13px;color:#6f6f6f;padding:12px;text-align:center}
+.card .t{margin-top:10px;font-size:15px}
+.card .y{color:var(--muted);font-size:13px}
+.todo{margin:20px 0;padding:12px 14px;border:1px dashed #8a7400;background:#1a1600;color:#d9c25a;font-size:14px}
+.empty{color:var(--muted)}
+/* accueil */
+.splash{text-align:left}
+.splash .name{font-size:22px;letter-spacing:.02em;margin:34px 0 2px}
+.splash .tag{font-size:15px;margin:0}
+.btn{display:inline-block;background:var(--accent);color:#000;text-decoration:none;font-weight:700;letter-spacing:.06em;font-size:15px;padding:11px 30px;border-radius:999px;margin:41px 0 38px}
+.btn:hover{opacity:.88}
+.center{text-align:center}
+.splash h2{font-size:30px;font-style:italic;font-weight:400;margin:0 0 10px}
+.video{aspect-ratio:16/9;background:#111;outline:1px solid #222;position:relative}
+.video video,.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video .ph{position:absolute;inset:0;display:none;align-items:center;justify-content:center;color:#aaa;font-size:14px;text-align:center;padding:20px}
+.video.empty .ph{display:flex}
+.caption{font-weight:700;font-size:14px;margin:8px 0 14px}
+.social{list-style:none;display:flex;gap:8px;padding:0;margin:8px 0 0}
+.social svg{width:34px;height:27px;fill:currentColor;display:block}
+/* a propos */
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:start}
+.about .photo{aspect-ratio:4/5;background:var(--ph);position:relative;overflow:hidden}
+.about .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.about p{margin:0 0 1em;font-size:18px;font-family:Arial,Helvetica,sans-serif}
+/* projet */
+.back{font-size:14px;color:var(--muted);text-decoration:none}
+.back:hover{color:var(--fg)}
+.sub{color:var(--muted);margin:-14px 0 24px}
+footer.site{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr;gap:24px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:26px}.wrap{padding:0 16px}}
+
+.watch{margin:12px 0 0;font-size:14px;color:var(--muted)}
+.watch a:hover{color:var(--fg)}

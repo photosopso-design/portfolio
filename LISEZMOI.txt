@@ -1,0 +1,87 @@
+SITE PORTFOLIO – SOFIANE BOUCHENTOUF
+====================================
+
+Site statique (HTML/CSS), sans aucune dépendance à Adobe.
+Ouvre index.html dans ton navigateur pour le voir en local.
+
+CE QUI EST FAIT
+- Accueil, À propos, les 6 galeries et le menu (8 entrées), avec tes textes d'origine.
+- 35 pages de projets (une par vignette), pour l'instant avec le titre seulement.
+- Les liens gardent la même forme que sur Adobe : /photographie, /info, etc.
+- Site configuré en "noindex" (non référencé par Google, accessible seulement avec le lien).
+  Pour le référencer : supprime la ligne <meta name="robots" ...> dans les pages.
+
+CE QUI MANQUE (à me renvoyer ou à déposer toi-même)
+1. Les images. Dépose-les sous ces noms :
+   - assets/a-propos.jpg   (portrait de la page À propos)
+   - assets/cv.pdf         (ton CV en PDF)
+   - assets/video/bande-demo-2026.mp4   (bande-démo de l'accueil, ou lien YouTube)
+   - Vignettes des galeries (format 16:9 conseillé, ~1600 px de large) :
+
+RÉALISATION DOCUMENTAIRE
+  - assets/covers/portrait-de-mr-gomez.jpg   (Ler Portrait de MR. Gomez)
+  - assets/covers/lenvol.jpg   (L'envol)
+  - assets/covers/au-final-ca-va.jpg   (Au final, ça va !)
+  - assets/covers/loin-des-yeux-pres-du-coeur.jpg   (Loin des yeux, près du coeur)
+  - assets/covers/le-soir-dun-ete.jpg   (Le soir d'un été)
+
+Production audiovisuelle
+  - assets/covers/pas-a-pas.jpg   (Pas à Pas - Documentaire)
+  - assets/covers/de-tom-a-claire-recit-photo.jpg   (De Tom à Claire - Récit photo)
+  - assets/covers/le-pont-du-diable.jpg   (ON Nettoie & On Dégage- Film pellicule 16mm)
+  - assets/covers/mm.jpg   (ANONYMES - Moyen Métrage)
+  - assets/covers/le-chemin-du-temps-perdu.jpg   (Le Chemin Du Temps Perdu - Documentaire)
+  - assets/covers/les-murs-parlent.jpg   (Les Murs Parlent -fiction)
+  - assets/covers/la-fabrique-des-acteurs-teaser.jpg   (La Fabrique des acteurs - Teaser)
+
+PHOTOGRAPHIE
+  - assets/covers/talon-pointe.jpg   (Talon Pointe)
+  - assets/covers/soiree-halloweeen.jpg   (Soirée Déguisée - BDE SATISFACTION)
+  - assets/covers/la-nuit-du-handicap.jpg   (Chaudière Room - Première édition)
+  - assets/covers/jsp.jpg   (My essencils)
+  - assets/covers/aa.jpg   (Bal du lycée Marseilleveyre - 2023)
+  - assets/covers/rap.jpg   (Soldat & Djiha & Mazen)
+  - assets/covers/may-rika-massea-group-dj.jpg   (May Rica - Babyclub)
+  - assets/covers/kk.jpg   (L'Avant Cour - Restaurant)
+  - assets/covers/boxe.jpg   (Boxe)
+  - assets/covers/h.jpg   (Fête au Dailycat - Restaurant)
+  - assets/covers/massea-group.jpg   (Massea Group)
+  - assets/covers/circuit-paul-ricard.jpg   (Circuit Paul Ricard)
+  - assets/covers/lmm.jpg   (Autoportrait - Lycée Frédéric Mistral, Marseille)
+  - assets/covers/dd.jpg   (Le Vieux Foyal - Rhums)
+  - assets/covers/oo.jpg   (Fête de la musique - La Plaine)
+
+PUBLICITÉ
+  - assets/covers/kappa.jpg   (KAPPA)
+  - assets/covers/cupra.jpg   (CUPRA)
+  - assets/covers/talon-pointe-1.jpg   (Talon Pointe)
+
+FPV
+  - assets/covers/showreel-fpv.jpg   (Showreel FPV)
+  - assets/covers/wei-satis-2025.jpg   (WEI Satis 2025)
+  - assets/covers/comme-un-souvenir-dete.jpg   (Comme un souvenir d'été)
+  - assets/covers/un-soir-au-stade-de-foot-avec-les-copaings.jpg   (Un soir au stade de foot avec les copaings)
+
+curriculum vitae
+  - assets/covers/cv.jpg   (CV)
+
+2. Le contenu de chaque projet (photos, vidéos, textes) : pas dans les captures reçues.
+3. La page DRONE : aucune capture reçue.
+4. Les vidéos : elles sont hébergées par Adobe et disparaîtront avec l'abonnement.
+   Le plus simple est de les mettre sur ta chaîne YouTube (en "non répertoriée" si tu veux
+   les garder discrètes) puis d'intégrer le lien. GitHub limite chaque fichier à 100 Mo.
+
+STYLE
+Les couleurs et polices exactes de ton thème Adobe n'étaient pas dans les captures :
+police système, fond blanc, bouton PORTFOLIO bleu nuit. Envoie-moi une capture d'écran
+de chaque page (largeur ordinateur) pour que j'ajuste.
+
+METTRE EN LIGNE SUR GITHUB PAGES (gratuit)
+1. Crée un compte sur github.com.
+2. Nouveau dépôt (bouton "New") : nom, par exemple, "portfolio", visibilité Public
+   (Pages gratuit exige un dépôt public ; l'adresse reste invisible si tu ne la partages pas).
+3. "uploading an existing file" : glisse TOUT le contenu de ce dossier (pas le dossier lui-même)
+   puis "Commit changes".
+4. Settings > Pages > Source : "Deploy from a branch", branche main, dossier /(root), Save.
+5. Après 1 à 2 minutes, ton site est sur https://TONPSEUDO.github.io/portfolio/
+   C'est cette adresse (et celles des pages, ex. .../photographie/) à mettre dans ton CV.
